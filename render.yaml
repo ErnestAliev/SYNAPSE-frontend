@@ -3,6 +3,8 @@ services:
     name: synapse12-frontend
     runtime: static
     branch: main
+    domains:
+      - www.synapse12.com
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
     autoDeployTrigger: commit
